@@ -1,4 +1,4 @@
-﻿const items = [
+const items = [
   { label: "Home", href: "#home" },
   { label: "Nossos Serviços", href: "#servicos" },
   { label: "Por que contratar", href: "#porque" },

@@ -1,4 +1,4 @@
-﻿import { motion } from "framer-motion";
+import { motion } from "framer-motion";
 import { ShieldCheck, Clock3, Wallet, Brush } from "lucide-react";
 
 const benefits = [

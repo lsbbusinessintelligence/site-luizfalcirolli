@@ -1,4 +1,4 @@
-﻿import { MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { COMPANY } from "@/lib/siteConfig";
 
 const Footer = () => (

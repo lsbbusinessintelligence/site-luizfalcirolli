@@ -1,4 +1,4 @@
-﻿import { motion } from "framer-motion";
+import { motion } from "framer-motion";
 import { MessageCircle, Check, Zap, ShieldCheck } from "lucide-react";
 import { WHATSAPP_URL } from "@/lib/siteConfig";
 

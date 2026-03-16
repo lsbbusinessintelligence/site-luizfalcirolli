@@ -1,4 +1,4 @@
-﻿import { motion } from "framer-motion";
+import { motion } from "framer-motion";
 
 const photos = [
   { src: "/images/luizfalcirolli/CLIENTE_LUIZ_ELETRICISTA_01.jpeg", alt: "Instalação elétrica residencial pelo Sr. Luiz" },

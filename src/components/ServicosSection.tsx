@@ -1,4 +1,4 @@
-﻿import { motion } from "framer-motion";
+import { motion } from "framer-motion";
 import { Zap, Settings, Lightbulb, ShieldAlert, AlertTriangle, Plug } from "lucide-react";
 
 const services = [
