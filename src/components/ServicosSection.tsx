@@ -1,7 +1,37 @@
 import { motion } from "framer-motion";
-import { Zap, Settings, Lightbulb, ShieldAlert, Workflow, Factory } from "lucide-react";
+import { Zap, Settings, Lightbulb, ShieldAlert, Workflow, Factory, Plug, AlertTriangle } from "lucide-react";
 
 const services = [
+  {
+    icon: Plug,
+    title: "Instalações e Trocas",
+    desc: "Chuveiros, torneiras elétricas, ventiladores de teto, tomadas e interruptores instalados com segurança e precisão.",
+  },
+  {
+    icon: Settings,
+    title: "Quadro de Força e Disjuntores",
+    desc: "Manutenção, troca de disjuntores que caem e organização de painéis elétricos para máxima eficiência.",
+  },
+  {
+    icon: Lightbulb,
+    title: "Iluminação",
+    desc: "Instalação de lustres, luminárias, fitas LED e sensores de presença para valorizar seu ambiente.",
+  },
+  {
+    icon: ShieldAlert,
+    title: "Manutenção Preventiva",
+    desc: "Revisão completa da fiação para evitar curtos-circuitos e reduzir o consumo de energia elétrica.",
+  },
+  {
+    icon: AlertTriangle,
+    title: "Atendimento de Urgência",
+    desc: "Identificação e conserto de quedas de energia e cheiro de queimado com rapidez e segurança.",
+  },
+  {
+    icon: Zap,
+    title: "Serviços Gerais Elétricos",
+    desc: "Infraestrutura elétrica para residências e comércios, passagem de cabos e adequação de instalações.",
+  },
   {
     icon: Factory,
     title: "Infraestrutura Elétrica Industrial",
@@ -26,11 +56,6 @@ const services = [
     icon: ShieldAlert,
     title: "Manutenção Elétrica Industrial",
     desc: "Manutenção preventiva e corretiva em sistemas elétricos industriais para reduzir falhas e paradas.",
-  },
-  {
-    icon: Zap,
-    title: "Instalações Elétricas em Geral",
-    desc: "Serviços elétricos para indústrias, comércios e residências, sempre com qualidade e segurança.",
   },
 ];
 

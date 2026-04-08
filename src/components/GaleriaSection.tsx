@@ -1,7 +1,9 @@
 import { motion } from "framer-motion";
 
-const photos = Array.from({ length: 21 }, (_, index) => {
-  const imageNumber = String(index + 1).padStart(2, "0");
+const galleryImageNumbers = [1, 2, 3, 4, 5, 6, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21];
+
+const photos = galleryImageNumbers.map((number) => {
+  const imageNumber = String(number).padStart(2, "0");
 
   return {
     src: `/images/luizfalcirolli/CLIENTE_LUIZ_ELETRICISTA_${imageNumber}.jpeg`,
