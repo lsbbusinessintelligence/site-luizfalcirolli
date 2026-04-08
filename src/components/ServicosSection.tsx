@@ -1,36 +1,36 @@
 import { motion } from "framer-motion";
-import { Zap, Settings, Lightbulb, ShieldAlert, AlertTriangle, Plug } from "lucide-react";
+import { Zap, Settings, Lightbulb, ShieldAlert, Workflow, Factory } from "lucide-react";
 
 const services = [
   {
-    icon: Plug,
-    title: "Instalações e Trocas",
-    desc: "Chuveiros, torneiras elétricas, ventiladores de teto, tomadas e interruptores instalados com segurança e precisão.",
+    icon: Factory,
+    title: "Infraestrutura Elétrica Industrial",
+    desc: "Execução de infraestrutura elétrica industrial com planejamento técnico, segurança e padrão profissional.",
   },
   {
     icon: Settings,
-    title: "Quadro de Força e Disjuntores",
-    desc: "Manutenção, troca de disjuntores que caem e organização de painéis elétricos para máxima eficiência.",
+    title: "Eletrocalhas e Eletrodutos",
+    desc: "Montagem de eletrocalhas, eletrodutos e organização de rotas de cabos para ambientes industriais.",
   },
   {
     icon: Lightbulb,
-    title: "Iluminação",
-    desc: "Instalação de lustres, luminárias, fitas LED e sensores de presença para valorizar seu ambiente.",
+    title: "Iluminação Industrial",
+    desc: "Instalação e adequação de iluminação industrial para áreas produtivas, técnicas e de circulação.",
+  },
+  {
+    icon: Workflow,
+    title: "Comandos Elétricos e Máquinas",
+    desc: "Interligação, ajustes e suporte em comandos elétricos e máquinas, com foco em confiabilidade operacional.",
   },
   {
     icon: ShieldAlert,
-    title: "Manutenção Preventiva",
-    desc: "Revisão completa da fiação para evitar curtos-circuitos e reduzir o consumo de energia elétrica.",
-  },
-  {
-    icon: AlertTriangle,
-    title: "Atendimento de Urgência",
-    desc: "Identificação e conserto de quedas de energia e cheiro de queimado com rapidez e segurança.",
+    title: "Manutenção Elétrica Industrial",
+    desc: "Manutenção preventiva e corretiva em sistemas elétricos industriais para reduzir falhas e paradas.",
   },
   {
     icon: Zap,
-    title: "Serviços Gerais Elétricos",
-    desc: "Infraestrutura elétrica para residências e comércios, passagem de cabos e adequação de instalações.",
+    title: "Instalações Elétricas em Geral",
+    desc: "Serviços elétricos para indústrias, comércios e residências, sempre com qualidade e segurança.",
   },
 ];
 
@@ -48,7 +48,7 @@ const ServicosSection = () => (
           Nossos <span className="text-gradient">Serviços</span>
         </h2>
         <p className="text-muted-foreground text-lg">
-          Soluções elétricas completas para sua residência ou comércio com segurança e qualidade técnica.
+          Soluções elétricas completas para indústria, comércio e residência com segurança e qualidade técnica.
         </p>
       </motion.div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
